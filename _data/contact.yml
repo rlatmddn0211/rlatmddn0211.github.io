@@ -3,8 +3,9 @@
 - type: github
   icon: "fab fa-github"
 
-- type: twitter
-  icon: "fa-brands fa-x-twitter"
+- type: portfolio
+  icon: "fas fa-briefcase"
+  url: "https://universal-citron-8cd.notion.site/Portfolio-57609fa3625183daa0e2015c27a93ac8"
 
 - type: email
   icon: "fas fa-envelope"

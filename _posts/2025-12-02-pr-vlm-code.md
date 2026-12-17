@@ -4,7 +4,7 @@ title: "[CLIP] Zero-shot Prediction & Linear Probe "
 date: 2025-12-02 14:00:00 +0900
 categories: Paper_Review
 tags: [
-    Zero_shot,Linear_Probe, computer_vision, Vision_Language_Models, paper_review , VLM, Zero-shot, NLP
+    Linear_Probe, computer_vision, Vision_Language_Models, paper_review , VLM, Zero-shot, NLP
 ]
 ---
 

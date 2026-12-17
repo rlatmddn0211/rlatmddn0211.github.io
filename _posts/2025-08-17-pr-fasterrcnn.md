@@ -4,7 +4,7 @@ title: "PR [Faster R-CNN:Towards Real-Time Object Detection with Region Proposal
 date: 2025-8-10 14:00:00 +0900
 categories: Paper_Review
 tags: [
-    computer_vision, Object_Detection, paper_review , CNN, R_CNN
+    computer_vision, object_detection, paper_review , CNN, R_CNN
 ]
 ---
 
