@@ -10,7 +10,7 @@ pin: true
 
 버튼을 누르는 로봇이 어제 성공한 위치에서 오늘도 성공할까요? 다른 위치에서 대신 성공했다면 평균 성공률은 그대로일 수 있습니다. 추가 학습이 기존 행동을 얼마나 보존하는지 알아보려면 **학습 전후에 같은 사례를 짝지어야 합니다.**
 
-[Practice Allocation](https://github.com/rlatmddn0211/practice_allocation) 실험 중 이 문제가 가장 뚜렷했던 조건을 골랐습니다. 과거에 성공한 에피소드의 행동을 우선 보호하며 학습했을 때, 학습을 멈춘 경우와 최종 성공률이 소수점 둘째 자리까지 같았습니다.
+[Practice Allocation](https://github.com/rlatmddn0211/Robot-Learning-under-Limited-Practice-Budgets) 실험 중 이 문제가 가장 뚜렷했던 조건을 골랐습니다. 과거에 성공한 에피소드의 행동을 우선 보호하며 학습했을 때, 학습을 멈춘 경우와 최종 성공률이 소수점 둘째 자리까지 같았습니다.
 
 ## 716건에서 716건으로
 
@@ -22,7 +22,7 @@ pin: true
 | 실패 | **73** | 1,211 | 1,284 |
 | 합계 | 716 | 1,284 | 2,000 |
 
-[공개한 평가 요약값](https://github.com/rlatmddn0211/practice_allocation/blob/main/06_retention_interventions/68_retention_intervention_result_review_v1/results/20261028T072607Z_review_323af171/evidence_record.json)에서 사례 수로 환산한 표입니다. 학습 전과 후에 모두 성공한 경우는 643건입니다. 원래 성공하던 716건 중 73건, 약 **10.2%**는 실패로 바뀌었습니다. 반대로 원래 실패하던 1,284건 중 73건이 성공으로 바뀌었습니다.
+[공개한 평가 요약값](https://github.com/rlatmddn0211/Robot-Learning-under-Limited-Practice-Budgets/blob/main/archive/06_retention_interventions/68_retention_intervention_result_review_v1/results/20261028T072607Z_review_323af171/evidence_record.json)에서 사례 수로 환산한 표입니다. 학습 전과 후에 모두 성공한 경우는 643건입니다. 원래 성공하던 716건 중 73건, 약 **10.2%**는 실패로 바뀌었습니다. 반대로 원래 실패하던 1,284건 중 73건이 성공으로 바뀌었습니다.
 
 전체 2,000쌍을 분모로 삼으면 성공 획득과 상실이 각각 3.65%p입니다. 두 변화가 정확히 상쇄되면서 성공률은 35.80%로 유지됐습니다.
 
@@ -53,11 +53,11 @@ pin: true
 
 기본 SAC와 비교하면 차이는 **+1.10%p**로 줄어듭니다. 관측한 정책들을 고정하고 평가 사례를 짝지어 다시 뽑아 계산한 95% 구간은 −0.25%p에서 +2.45%p였습니다. 출발 정책 다섯 개 중 하나를 제외하면 차이가 0이 되는 경우도 있었습니다. 이 결과만으로 성공 경험 우선 보호가 기본 SAC보다 안정적으로 낫다고 결론 내리기는 어렵습니다.
 
-다음으로 확인하고 싶은 건 버튼 근처까지 도달한 뒤의 행동입니다. [같은 초기 상태에서 두 정책을 비교한 영상](https://github.com/rlatmddn0211/practice_allocation#일반-경험-보호와-성공-경험-우선-보호)에는 한 정책만 버튼을 누른 사례와 결과가 반대로 나온 사례가 함께 있습니다. 두 정책이 버튼에 접근하는 거리와 실제 누른 깊이를 따로 기록하면, 접근과 접촉 중 어느 단계에서 차이가 났는지 좁힐 수 있습니다.
+다음으로 확인하고 싶은 건 버튼 근처까지 도달한 뒤의 행동입니다. [같은 초기 상태에서 두 정책을 비교한 영상](https://github.com/rlatmddn0211/Robot-Learning-under-Limited-Practice-Budgets#일반-경험-보호와-성공-경험-우선-보호)에는 한 정책만 버튼을 누른 사례와 결과가 반대로 나온 사례가 함께 있습니다. 두 정책이 버튼에 접근하는 거리와 실제 누른 깊이를 따로 기록하면, 접근과 접촉 중 어느 단계에서 차이가 났는지 좁힐 수 있습니다.
 
 ## 실험 자료
 
-- [평가 사례와 체크포인트 구성](https://github.com/rlatmddn0211/practice_allocation/blob/main/06_retention_interventions/64_gain_loss_recovery_baseline_v1/README.md)
-- [보호할 관측을 뽑는 규칙과 실험 설계](https://github.com/rlatmddn0211/practice_allocation/blob/main/06_retention_interventions/66_retention_intervention_queue_v1/README.md)
-- [고정 정책과 현재 정책의 KL 손실 구현](https://github.com/rlatmddn0211/practice_allocation/blob/main/06_retention_interventions/66_retention_intervention_queue_v1/retention_learning.py#L319-L337)
-- [전체 결과와 출발 정책별 차이](https://github.com/rlatmddn0211/practice_allocation/blob/main/06_retention_interventions/68_retention_intervention_result_review_v1/results/20261028T072607Z_review_323af171/report_ko.md)
+- [평가 사례와 체크포인트 구성](https://github.com/rlatmddn0211/Robot-Learning-under-Limited-Practice-Budgets/blob/main/archive/06_retention_interventions/64_gain_loss_recovery_baseline_v1/README.md)
+- [보호할 관측을 뽑는 규칙과 실험 설계](https://github.com/rlatmddn0211/Robot-Learning-under-Limited-Practice-Budgets/blob/main/archive/06_retention_interventions/66_retention_intervention_queue_v1/README.md)
+- [고정 정책과 현재 정책의 KL 손실 구현](https://github.com/rlatmddn0211/Robot-Learning-under-Limited-Practice-Budgets/blob/main/archive/06_retention_interventions/66_retention_intervention_queue_v1/retention_learning.py#L319-L337)
+- [전체 결과와 출발 정책별 차이](https://github.com/rlatmddn0211/Robot-Learning-under-Limited-Practice-Budgets/blob/main/archive/06_retention_interventions/68_retention_intervention_result_review_v1/results/20261028T072607Z_review_323af171/report_ko.md)
